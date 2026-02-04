@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    font-family: 'Sarabun', sans-serif;
+    background-color: #fdf6ec;
+    color: #4b2e1e;
+}
+
+.hero {
+    background-image: 
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+        url("images/01.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+    font-family: 'Charm', cursive;
+}
+
+
+.hero h1 {
+    font-size: 3em;
+}
+
+.hero-links {
+    margin-top: 30px;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin: 0 10px;
+    padding: 12px 30px;
+    background-color: #f1d3a2;
+    color: #5a2b0c;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #e0b97c;
+    transform: translateY(-3px);
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.card {
+    background: #fffdf8;
+    border-left: 6px solid #b56a2b;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.08);
+}
+
+.card img {
+    width: 100%;
+    max-height: 280px;   /* ปรับได้ตามชอบ */
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+
+
+.sub-hero {
+    background-color: #b56a2b;
+    color: white;
+    padding: 40px 20px;
+}
+
+.back-btn {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #8b4513;
+    color: white;
+}
